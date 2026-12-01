@@ -17,13 +17,13 @@ tracks:
     commit: "181d1dda5c4f1450f450a418d4831e0791e94ba2"
   - slug: actions-docker
     repo: hcmute-dsc/learning-hub-track-actions-docker
-    commit: "8cf913683dcd386a005f9851b96b65a36d672142"
+    commit: "3137aca6718575caf4c16fc9d24b8b799f3b4797"
   - slug: github-actions-basics
     repo: hcmute-dsc/learning-hub-track-github-actions-basics
     commit: "c17c8819ef43a8210cc692cb9c3bcd8aa69e3d8d"
   - slug: docker-basics
     repo: hcmute-dsc/learning-hub-track-docker-basics
-    commit: "9fadae2e5edf7a9de647263e2d60d13ae0b46eab"
+    commit: "864172a52c2410fc3f5053e5f71ab75ce49c89d5"
   - slug: docker-intermediate
     repo: hcmute-dsc/learning-hub-track-docker-intermediate
     commit: "050c1ac754f7def8362505812b9c0acad2955423"
