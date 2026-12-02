@@ -31,9 +31,8 @@ lanes:
 nodes:
   - id: git-github
     lane: ci
-    title: "Git và GitHub"
+    track: git-github-basics
     summary: "Commit, branch, pull request: nền tảng để nộp bài và làm việc nhóm."
-    planned: true
   - id: github-actions-basics
     lane: ci
     track: github-actions-basics
@@ -66,6 +65,7 @@ nodes:
 edges:
   - { from: git-github, to: github-actions-basics, kind: prerequisite }
   - { from: git-github, to: actions-docker, kind: prerequisite }
+  - { from: git-github, to: discord-webhook-automation, kind: prerequisite }
   - { from: docker-basics, to: docker-intermediate, kind: prerequisite }
   - { from: github-actions-basics, to: actions-docker-ci, kind: prerequisite }
   - { from: docker-basics, to: actions-docker-ci, kind: prerequisite }
