@@ -1,0 +1,73 @@
+# Bản đồ học (https://learn.hcmute-dsc.io.vn/roadmap, learning-hub#187).
+# Đặc tả đầy đủ: CONTENT-SPECIFICATION §3.11
+# https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md
+#
+# - lanes: các nhánh. Trên màn hình rộng mỗi nhánh là một cột, trên điện thoại là một khối.
+# - nodes: mỗi ô là một track (`track:`), một chương của track (`track:` + `module:` = slug
+#   trong module.yaml), hoặc một chủ đề chưa có track (`planned: true`, cần `title`).
+#   `title`/`summary` không ghi thì lấy từ track hoặc chương. Trong một nhánh, các ô giữ
+#   thứ tự trong file.
+# - edges: prerequisite = cần học trước, next = nên học tiếp, optional = liên quan.
+#   Không được tạo vòng.
+# - Track có trong tracks.yaml mà chưa có ô nào ở đây sẽ tự hiện ở nhánh "Lộ trình khác".
+#   Thêm, tách hoặc đổi tên track: sửa file này trong cùng PR với tracks.yaml.
+lanes:
+  - id: ci
+    title: "Git và GitHub Actions"
+    summary: "Đưa code lên GitHub và để GitHub tự kiểm tra, tự deploy."
+  - id: docker
+    title: "Docker"
+    summary: "Đóng gói ứng dụng để chạy giống nhau ở mọi máy."
+  - id: combined
+    title: "Học gộp Actions và Docker"
+    summary: "Một dự án portfolio đi từ Actions tới Docker, thay cho hai track lẻ."
+  - id: data
+    title: "Dữ liệu"
+    summary: "Truy vấn và thiết kế database với SQL."
+  - id: automation
+    title: "Tự động hoá"
+    summary: "Dùng HTTP, webhook và API để máy làm việc thay bạn."
+
+nodes:
+  - id: git-github
+    lane: ci
+    title: "Git và GitHub"
+    summary: "Commit, branch, pull request: nền tảng để nộp bài và làm việc nhóm."
+    planned: true
+  - id: github-actions-basics
+    lane: ci
+    track: github-actions-basics
+
+  - id: docker-basics
+    lane: docker
+    track: docker-basics
+  - id: docker-intermediate
+    lane: docker
+    track: docker-intermediate
+
+  - id: actions-docker
+    lane: combined
+    track: actions-docker
+  - id: actions-docker-ci
+    lane: combined
+    track: actions-docker
+    module: actions-docker
+    title: "CI/CD với Docker"
+    summary: "Để GitHub Actions tự build, kiểm tra và đẩy image lên GHCR."
+
+  - id: sql-30-days
+    lane: data
+    track: sql-30-days
+
+  - id: discord-webhook-automation
+    lane: automation
+    track: discord-webhook-automation
+
+edges:
+  - { from: git-github, to: github-actions-basics, kind: prerequisite }
+  - { from: git-github, to: actions-docker, kind: prerequisite }
+  - { from: docker-basics, to: docker-intermediate, kind: prerequisite }
+  - { from: github-actions-basics, to: actions-docker-ci, kind: prerequisite }
+  - { from: docker-basics, to: actions-docker-ci, kind: prerequisite }
+  - { from: actions-docker, to: docker-intermediate, kind: next }
+  - { from: github-actions-basics, to: discord-webhook-automation, kind: optional }
