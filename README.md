@@ -11,6 +11,7 @@ Từ 18/11/2026 mỗi track nằm trong **repo riêng** `hcmute-dsc/learning-hub
 
 - **Viết hoặc sửa bài:** làm trong repo của track đó, theo CONTRIBUTING của repo track.
 - **Đưa lên site:** mở PR vào repo này, đổi `commit` của track trong `tracks.yaml`. CI tải mọi track ở commit đã ghim rồi kiểm tra cùng nhau. Ban chủ nhiệm duyệt và merge, rồi publish.
+- **Bản đồ học:** [`roadmap.yaml`](roadmap.yaml) xếp các track (và chương) thành bản đồ ở https://learn.hcmute-dsc.io.vn/roadmap: nhánh nào, học gì trước, học gì tiếp. Thêm, tách hoặc đổi tên track thì sửa file này trong cùng PR với `tracks.yaml`.
 - **Track mới:** mở issue "Đề xuất" ở repo này. Ban chủ nhiệm tạo repo từ template và cấp quyền cho mentor.
 
 Kiểm tra registry trên máy (cần `../learning-hub` đã build `@hub/content`, xem CONTRIBUTING bước 3):
@@ -27,6 +28,7 @@ node tools/assemble-registry.mjs ../learning-hub .check && node ../learning-hub/
 
 ```
 tracks.yaml                 # registry: slug, repo, commit được publish của từng track
+roadmap.yaml                # bản đồ học: nhánh, ô và quan hệ giữa các track (CONTENT-SPECIFICATION §3.11)
 tools/assemble-registry.mjs # tải mọi track ở commit đã ghim vào một thư mục để kiểm tra
 ```
 

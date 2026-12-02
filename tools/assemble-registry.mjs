@@ -9,7 +9,9 @@
  * - reads tracks.yaml with parseRegistry() from @hub/content (build it first);
  * - downloads each track repo at its pinned commit (public repos, no token needed);
  * - checks the repo holds only tracks/<slug>/, then copies that folder;
- * - also copies tracks/ still kept in this repo (until every track has moved).
+ * - also copies tracks/ still kept in this repo (until every track has moved);
+ * - copies roadmap.yaml, the learning map (CONTENT-SPECIFICATION §3.11), so the validator
+ *   checks it against every track (learning-hub#187).
  */
 import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -64,5 +66,9 @@ for (const { slug, repo, commit } of entries) {
   cpSync(join(root, 'tracks', slug), target, { recursive: true });
   rmSync(work, { recursive: true, force: true });
   console.log(`  tracks/${slug}  ${repo}@${commit.slice(0, 7)}`);
+}
+if (existsSync('roadmap.yaml')) {
+  cpSync('roadmap.yaml', join(out, 'roadmap.yaml'));
+  console.log('  roadmap.yaml  (this repo)');
 }
 console.log(`✓ ${entries.length} track(s) from the registry → ${out}`);

@@ -22,6 +22,17 @@ Track trong repo riêng (`learning-hub-track-<slug>`) chỉ lên site khi commit
 4. CI `validate` tải **mọi** track ở commit đã ghim và kiểm tra cùng nhau: slug, uid trùng giữa các track, prerequisite sang track khác.
 5. Ban chủ nhiệm duyệt, squash merge, rồi sync và publish trên trang quản trị.
 
+## Bản đồ học (`roadmap.yaml`)
+
+[`roadmap.yaml`](roadmap.yaml) là bản đồ ở trang [/roadmap](https://learn.hcmute-dsc.io.vn/roadmap) ([learning-hub#187](https://github.com/hcmute-dsc/learning-hub/issues/187)). Cách viết có ở đầu file và ở [CONTENT-SPECIFICATION §3.11](https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md).
+
+- Mỗi ô là một track, một chương của track (`module:` là `slug` trong `module.yaml`), hoặc một chủ đề chưa có track (`planned: true`).
+- Quan hệ: `prerequisite` (cần học trước), `next` (nên học tiếp), `optional` (liên quan). Không được tạo vòng.
+- `prerequisites:` trong `track.yaml` cũng tự thành cạnh "cần học trước".
+- Track chưa có ô nào tự hiện ở nhánh "Lộ trình khác". Vì vậy track mới không bao giờ bị thiếu, nhưng nên đặt nó vào đúng nhánh.
+- **Thêm, tách hoặc đổi tên track:** sửa `roadmap.yaml` trong cùng PR với `tracks.yaml`. CI kiểm tra mọi ô trỏ tới track và chương có thật ở commit đã ghim.
+- Bản đồ lên site cùng lần publish nội dung (sync rồi publish trên trang quản trị).
+
 ## Quy tắc quan trọng
 
 - Chỉ ghim **commit đầy đủ 40 ký tự** trên `main` của repo track, không ghi tên nhánh. Nhờ vậy nội dung trên site chỉ đổi qua một PR đã được duyệt.
