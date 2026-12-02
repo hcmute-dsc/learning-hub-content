@@ -5,7 +5,9 @@ description: Publish merged track changes (pinned in learning-hub-content tracks
 
 # Publish content
 
-Publishing changes what every member sees, and posts to the club's Discord. **Only do it when the user asked for it in chat.**
+Publishing changes what every member sees, and posts to the club's Discord when it adds lessons. **Only do it when the user asked for it in chat.**
+
+Discord (learning-hub#300): a publish posts only when it adds a track, a lesson or an exercise. Edits alone post nothing, unless the admin ticks **Thông báo lên Discord** in the Publish dialog. Leave the box unticked unless the user asks to announce the edits.
 
 ## 0. Pin the track commit first
 
@@ -50,7 +52,7 @@ Click **Publish**, then confirm in the dialog. The version becomes **Đang dùng
   - new items appear in the right chapter;
   - the footer `Nguồn: … @ <sha>` shows the new commit.
 - Open one or two changed lessons and check the fix is there.
-- Ask the user to check the Discord club channel, which agents can't read. They should see a "📚 Nội dung mới đã được publish" message with the track, the lesson titles and, under each track, a link to **that track's repo** ("Xem thay đổi" compare, or "Xem nội dung" for a new track). A publish that adds, changes and removes nothing posts **no** message (learning-hub#25).
+- Ask the user to check the Discord club channel, which agents can't read. When the publish adds lessons (or the box was ticked), they should see a "📚 Nội dung mới đã được publish" message with the tracks that got new lessons, the new lesson titles, a count of edited lessons and, under each track, a link to **that track's repo** ("Xem thay đổi" compare, or "Xem nội dung" for a new track). A publish that only edits or removes lessons posts **no** message (learning-hub#300), and neither does one that changes nothing (learning-hub#25).
 
 ## 5. Close the loop
 
