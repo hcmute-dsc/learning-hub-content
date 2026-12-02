@@ -27,3 +27,6 @@ tracks:
   - slug: docker-intermediate
     repo: hcmute-dsc/learning-hub-track-docker-intermediate
     commit: "c32da9522735704de04c3de97aaf4555fcc73c07"
+  - slug: git-github-basics
+    repo: hcmute-dsc/learning-hub-track-git-github-basics
+    commit: "466a9e5119241d87aa45b09862d0ff3a4092901c"
