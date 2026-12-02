@@ -11,19 +11,19 @@
 tracks:
   - slug: sql-30-days
     repo: hcmute-dsc/learning-hub-track-sql-30-days
-    commit: "079c6cb53c951bb7e79c88897fda3da22ea9db53"
+    commit: "03c84b1d37f5c3511043222ff44d340cf6bd5b9e"
   - slug: discord-webhook-automation
     repo: hcmute-dsc/learning-hub-track-discord-webhook-automation
-    commit: "181d1dda5c4f1450f450a418d4831e0791e94ba2"
+    commit: "eebe090a23ad409263b2ac37d2984e39abc0088f"
   - slug: actions-docker
     repo: hcmute-dsc/learning-hub-track-actions-docker
-    commit: "e3ee4c1db6a903b28ffbd9c734946dd1b748c9e3"
+    commit: "f9db19a48b4805e541a0265ace506f3ea7181873"
   - slug: github-actions-basics
     repo: hcmute-dsc/learning-hub-track-github-actions-basics
-    commit: "c17c8819ef43a8210cc692cb9c3bcd8aa69e3d8d"
+    commit: "fbdb06e151366588c6633feaf49885890301cf61"
   - slug: docker-basics
     repo: hcmute-dsc/learning-hub-track-docker-basics
-    commit: "06b6007c3388fef86a176d746d2d95ad967b4805"
+    commit: "1039a69fc966a03597ba42b0fc5d866be55dfb44"
   - slug: docker-intermediate
     repo: hcmute-dsc/learning-hub-track-docker-intermediate
-    commit: "050c1ac754f7def8362505812b9c0acad2955423"
+    commit: "7d23425dd05ac1805185e30393b87e88dcfb36a7"
