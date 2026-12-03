@@ -36,6 +36,9 @@ nodes:
   - id: github-actions-basics
     lane: ci
     track: github-actions-basics
+  - id: github-actions-intermediate
+    lane: ci
+    track: github-actions-intermediate
 
   - id: docker-basics
     lane: docker
@@ -67,6 +70,7 @@ nodes:
 
 edges:
   - { from: git-github, to: github-actions-basics, kind: prerequisite }
+  - { from: github-actions-basics, to: github-actions-intermediate, kind: prerequisite }
   - { from: git-github, to: actions-docker, kind: prerequisite }
   - { from: git-github, to: discord-webhook-automation, kind: prerequisite }
   - { from: docker-basics, to: docker-intermediate, kind: prerequisite }
