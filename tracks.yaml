@@ -15,24 +15,21 @@ tracks:
   - slug: discord-webhook-automation
     repo: hcmute-dsc/learning-hub-track-discord-webhook-automation
     commit: "17b1dcede04f40e29464de575669fc672a1eee44"
-  - slug: actions-docker
-    repo: hcmute-dsc/learning-hub-track-actions-docker
-    commit: "97376e519be891a56e4e7e3feea02f76ae7099c5"
   - slug: github-actions-basics
     repo: hcmute-dsc/learning-hub-track-github-actions-basics
-    commit: "89f126f2cee9f286cf7d45f7e2f2be98b8c87be4"
+    commit: "b39f3c5db4d703e42e501b50859b4338bc8856a4"
   - slug: github-actions-intermediate
     repo: hcmute-dsc/learning-hub-track-github-actions-intermediate
-    commit: "971bd9a853d5630fa084aab6470b5d72b302e41a"
+    commit: "c60112da4869c3f85fefb62a4e2ca72261944a7b"
   - slug: docker-basics
     repo: hcmute-dsc/learning-hub-track-docker-basics
-    commit: "8efe92238050e8c192d544e99e7cda090775ee4f"
+    commit: "56f1fd9b8b5f4955e76ac97982ab236673999334"
   - slug: docker-intermediate
     repo: hcmute-dsc/learning-hub-track-docker-intermediate
-    commit: "9f5600ade6a547dd6cac9ee58289a4c67cf73f6a"
+    commit: "c8f61f6a0408b02ee01af839cd1be2640c600c3c"
   - slug: docker-release
     repo: hcmute-dsc/learning-hub-track-docker-release
-    commit: "843a1d9f6b480957c0e34da614072e8eb21b8cbd"
+    commit: "905fed1b495e61b325bc7a9c639262a9e10bdd20"
   - slug: git-github-basics
     repo: hcmute-dsc/learning-hub-track-git-github-basics
     commit: "701487e2731bb06dec4f5cef26e8ef039186063c"
