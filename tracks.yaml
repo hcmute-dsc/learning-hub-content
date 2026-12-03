@@ -20,7 +20,10 @@ tracks:
     commit: "97376e519be891a56e4e7e3feea02f76ae7099c5"
   - slug: github-actions-basics
     repo: hcmute-dsc/learning-hub-track-github-actions-basics
-    commit: "1f976a1c97b3cb392016d053a38012c3283c2477"
+    commit: "0535dd7be2ad7bddb172c0351872801ad73a57f0"
+  - slug: github-actions-intermediate
+    repo: hcmute-dsc/learning-hub-track-github-actions-intermediate
+    commit: "b230b5623e0e744369d8e85c3a79bd079dfc639f"
   - slug: docker-basics
     repo: hcmute-dsc/learning-hub-track-docker-basics
     commit: "8efe92238050e8c192d544e99e7cda090775ee4f"
