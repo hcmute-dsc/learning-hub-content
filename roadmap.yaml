@@ -63,6 +63,15 @@ nodes:
   - id: sql-30-days
     lane: data
     track: sql-30-days
+  - id: sql-intermediate
+    lane: data
+    track: sql-intermediate
+  - id: sql-database-objects
+    lane: data
+    track: sql-database-objects
+  - id: sql-in-practice
+    lane: data
+    track: sql-in-practice
 
   - id: discord-webhook-automation
     lane: automation
@@ -79,3 +88,6 @@ edges:
   - { from: docker-basics, to: actions-docker-ci, kind: prerequisite }
   - { from: actions-docker, to: docker-intermediate, kind: next }
   - { from: github-actions-basics, to: discord-webhook-automation, kind: optional }
+  - { from: sql-30-days, to: sql-intermediate, kind: prerequisite }
+  - { from: sql-intermediate, to: sql-database-objects, kind: prerequisite }
+  - { from: sql-database-objects, to: sql-in-practice, kind: prerequisite }
