@@ -11,7 +11,7 @@
 tracks:
   - slug: sql-30-days
     repo: hcmute-dsc/learning-hub-track-sql-30-days
-    commit: "31378f4b7c9d6b4704f73d03e788d6707aa13fda"
+    commit: "6866f5171eb0f0c4c3a417fb27195e6dff70e10f"
   - slug: discord-webhook-automation
     repo: hcmute-dsc/learning-hub-track-discord-webhook-automation
     commit: "17b1dcede04f40e29464de575669fc672a1eee44"
