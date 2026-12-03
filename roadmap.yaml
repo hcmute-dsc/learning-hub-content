@@ -43,6 +43,9 @@ nodes:
   - id: docker-intermediate
     lane: docker
     track: docker-intermediate
+  - id: docker-release
+    lane: docker
+    track: docker-release
 
   - id: actions-docker
     lane: combined
@@ -67,6 +70,7 @@ edges:
   - { from: git-github, to: actions-docker, kind: prerequisite }
   - { from: git-github, to: discord-webhook-automation, kind: prerequisite }
   - { from: docker-basics, to: docker-intermediate, kind: prerequisite }
+  - { from: docker-intermediate, to: docker-release, kind: prerequisite }
   - { from: github-actions-basics, to: actions-docker-ci, kind: prerequisite }
   - { from: docker-basics, to: actions-docker-ci, kind: prerequisite }
   - { from: actions-docker, to: docker-intermediate, kind: next }
