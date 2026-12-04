@@ -38,7 +38,7 @@ tracks:
     commit: "300bc9da49f7862a980358d99350c1bbf17b4dc9"
   - slug: sql-database-objects
     repo: hcmute-dsc/learning-hub-track-sql-database-objects
-    commit: "0f27187278bcf2d74dfbaf37a26d2942eaf5a923"
+    commit: "7f1096f2df5608e3a774b59bb5c619d457f4d5f3"
   - slug: sql-in-practice
     repo: hcmute-dsc/learning-hub-track-sql-in-practice
     commit: "14e3717d3b7fe916d4eeb08cad6ac780e8558fe5"
