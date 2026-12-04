@@ -11,7 +11,7 @@
 tracks:
   - slug: sql-30-days
     repo: hcmute-dsc/learning-hub-track-sql-30-days
-    commit: "c88df25f9b5a9699462d6a6fcf21d3ca2a350613"
+    commit: "2af874ec19b17bab7e8666f8f27dbc8524e330f8"
   - slug: discord-webhook-automation
     repo: hcmute-dsc/learning-hub-track-discord-webhook-automation
     commit: "17b1dcede04f40e29464de575669fc672a1eee44"
@@ -35,10 +35,10 @@ tracks:
     commit: "701487e2731bb06dec4f5cef26e8ef039186063c"
   - slug: sql-intermediate
     repo: hcmute-dsc/learning-hub-track-sql-intermediate
-    commit: "3ac2d49e405eac67d08782198382969b89eeb9d5"
+    commit: "300bc9da49f7862a980358d99350c1bbf17b4dc9"
   - slug: sql-database-objects
     repo: hcmute-dsc/learning-hub-track-sql-database-objects
     commit: "0f27187278bcf2d74dfbaf37a26d2942eaf5a923"
   - slug: sql-in-practice
     repo: hcmute-dsc/learning-hub-track-sql-in-practice
-    commit: "492374fab27bf15ef82ba146d88ff5093a041eda"
+    commit: "14e3717d3b7fe916d4eeb08cad6ac780e8558fe5"
