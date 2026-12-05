@@ -23,7 +23,7 @@ tracks:
     commit: "c60112da4869c3f85fefb62a4e2ca72261944a7b"
   - slug: docker-basics
     repo: hcmute-dsc/learning-hub-track-docker-basics
-    commit: "56f1fd9b8b5f4955e76ac97982ab236673999334"
+    commit: "8e4ff7ae031625c057949ef796994d071fc9bdc9"
   - slug: docker-intermediate
     repo: hcmute-dsc/learning-hub-track-docker-intermediate
     commit: "c8f61f6a0408b02ee01af839cd1be2640c600c3c"
